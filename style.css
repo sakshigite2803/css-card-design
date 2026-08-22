@@ -21,17 +21,9 @@ h1 {
 .card {
     width: 250px;
     background-color: white;
-
-    /* Border */
     border: 2px solid #333;
-
-    /* Border Radius */
     border-radius: 15px;
-
-    /* Margin */
     margin: 10px;
-
-    /* Padding */
     padding: 20px;
 
     box-sizing: border-box;
